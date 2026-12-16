@@ -4,7 +4,7 @@ import "fmt"
 
 func main() {
 	var username string
-	username = ""
+	username = "eddie_cabot"
 
 	var isAdmin bool
 	isAdmin = true
